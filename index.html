@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio | Victor Gabriel</title>
+</head>
+
+<body>
+
+    <div class="particulas">
+
+    </div>
+
+
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contato</a>
+            </li>
+        </ul>
+    </nav>
+
+
+    <main id="inicio" class="cabecalho">
+
+        <img src="img/foto-perfil.jpeg" alt="Foto do Victor" class="foto-perfil">
+        <h1>Victor Gabriel</h1>
+        <p class="paragrafo-p">Desenvolvedor Frond-End</p>
+
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">Ola, Sou um Desenvolvedor Frond-End, sou apaixonado por criar Sites Web únicos,
+                com Design Modernos.
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projeto-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+
+            <a href="https://dossantosborgesvictorgabriel-create.github.io/Jogo-de-yu-gi-oh-verdadeiro/" target="_blank" class="projetos-card-link">
+                <div class="projetos-card">
+                    <img src="./img/Captura de tela 2026-04-10 141234.png" alt="" class="projeto-imagem" height="225px" width="400px">
+                    <div class="caixa-projetos-texto">
+                        <h3 class="info-projetos">Jogo na Web Yu-Gi-Oh</h3>
+                        <p class="paragrafo-projetos">Meu primeiro projeto, Fiz esse Projeto onde
+                            Ultizei HTML, CSS, e JavaScript.</p>
+                    </div>
+                </div>
+            </a>
+
+            <div class="projetos-card">
+                <img src="" alt="" class="projeto-imagem">
+                <div class="caixa-projetos-texto">
+                    <h3 class="info-projetos">Em Breve</h3>
+                    <p class="paragrafo-projetos"></p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="" alt="" class="projeto-imagem">
+                <div class="caixa-projetos-texto">
+                    <h3 class="info-projetos">Em Breve</h3>
+                    <p class="paragrafo-projetos"></p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em Contato</h2>
+
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+
+            <div class="grupo-form">
+                <input id="nome" placeholder="Nome" class="campo-form">
+            </div>
+
+            <div class="grupo-form">
+                <textarea id="mensagem" placeholder="Digite Sua Mensagem" class="campo-form"></textarea>
+            </div>
+
+            <button type="submit" class="button-form">Enviar via WhatsApp</button>
+
+        </form>
+    </section>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
